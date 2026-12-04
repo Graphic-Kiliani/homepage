@@ -373,14 +373,18 @@
               </td>
             </tr>
 
-            <tr data-publication-topics="segmentation" onmouseout="ever_stop()" onmouseover="ever_start()">
+            <tr data-publication-topics="segmentation">
               <td colspan="2" style="padding:0px;">
                 <div class="publication-card">
                   <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;">
                     <tr>
                       <td style="padding:16px;width:25%;vertical-align:middle">
-                        <div style="width:100%; height:180px; display:flex; align-items:center;justify-content:center;">
-                          <img src='images/publication/PartLLM.jpg' width="100%" style="object-fit:cover; height:180px; border-radius:6px;" alt="PartLLM teaser figure" loading="lazy">
+                        <div>
+                          <video controls playsinline preload="none"
+                                 poster="images/publication/PartLLM.jpg"
+                                 aria-label="PartLLM project video">
+                            <source src="https://czvvd.github.io/PartLLMPage/assets/Paper_Video.mp4?v=20260922b" type="video/mp4">
+                          </video>
                         </div>
                       </td>
                       <td style="padding:16px;width:75%;vertical-align:middle">
@@ -425,22 +429,17 @@
               </td>
             </tr>
             
-            <tr data-publication-topics="generation" onmouseout="nexf_stop()" onmouseover="nexf_start()">
+            <tr data-publication-topics="generation">
               <td colspan="2" style="padding:0px;">
                 <div class="publication-card">
                   <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;">
                     <tr>
                       <td style="padding:16px;width:25%;vertical-align:middle">
-                        <div style="width:100%; height:180px; display:flex; align-items:center; justify-content:center;">
-                          <video id="quadlink_vid"
-                                 width="100%"
-                                 height="180"
-                                 muted
-                                 loop
-                                 playsinline
-                                 preload="metadata"
-                                 style="object-fit:cover; border-radius:6px;">
-                            <source src="video/publication/quadlink.mp4" type="video/mp4">
+                        <div>
+                          <video controls playsinline preload="none"
+                                 poster="https://graphic-kiliani.github.io/QuadLink-homepage/static/images/quadlink-paper-teaser.webp?v=20261121-method"
+                                 aria-label="QuadLink project video">
+                            <source src="https://graphic-kiliani.github.io/QuadLink-homepage/static/videos/quadlink_video.mp4?v=20261123-linear" type="video/mp4">
                           </video>
                         </div>
                       </td>
@@ -482,21 +481,6 @@
               </td>
             </tr>
             
-            <script>
-            function nexf_start() {
-              const v = document.getElementById("quadlink_vid");
-              if (!v) return;
-              v.currentTime = 0; // 不想每次从头播就删掉
-              const p = v.play();
-              if (p) p.catch(() => {});
-            }
-            function nexf_stop() {
-              const v = document.getElementById("quadlink_vid");
-              if (!v) return;
-              v.pause();
-            }
-            </script>
-
             <!-- Stub hover handlers for publications without custom video previews -->
             <script>
               function ever_start() {}
